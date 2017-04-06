@@ -59,7 +59,7 @@ The Guild Masters oversee all the decisions made and control the vision and dire
 
 # Loot System
 
-Tribute uses a hybrid loot council/roll system. Some items will be directly decided by the council, some will be rolled on by small groups of people put forth by the council, and other items will be openly rolled on. The Loot Council always reserves the right to council any item to any member for any reason at any time. 
+Tribute uses a hybrid loot council/roll system. Some items will be directly decided by the council, some will be rolled on by small groups of people put forth by the council, and other items will be openly rolled on.
 
 Having said that, we have a fairly simple system that will be followed the majority of the time.
 
@@ -73,3 +73,4 @@ Winning a piece of tier you rolled on does _not_ lock you out of receiving non-t
 2. Performance
 3. Level of upgrade
 4. Recent acquisitions
+* The Loot Council always reserves the right to council any item to any member for any reason at any time. 
