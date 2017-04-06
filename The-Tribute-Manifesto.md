@@ -38,7 +38,7 @@ Raiders are the first level raiding members of the guild. Raiders are expected t
 
 Core Raiders are the upper level raiding rank and backbone of the guild. Core Raiders are given priority on raid spots, and many pieces of gear. Being promoted to Core is up to your Class Leader and your ability to fulfill the following:
 
-1. Maintain 75% or greater attendance
+1. Maintain 75% or greater attendance over a 2 week period
 2. Have pre-raid best in slot gear and/or consistently work to improve your gear outside of raids
 3. Have an optimal raid spec
 4. Understand your class mechanics and perform up to your Class Leader's expectations. Your class leader will know what your gear and spec is, and expectations are set appropriately.
@@ -59,3 +59,17 @@ The Guild Masters oversee all the decisions made and control the vision and dire
 
 # Loot System
 
+Tribute uses a hybrid loot council/roll system. Some items will be directly decided by the council, some will be rolled on by small groups of people put forth by the council, and other items will be openly rolled on. The Loot Council always reserves the right to council any item to any member for any reason at any time. 
+
+Having said that, we have a fairly simple system that will be followed the majority of the time.
+
+* Core Raiders have priority over Raiders, and Raiders have priority over Socials. Officers and Class Leaders are treated as Core Raiders for the purposes of loot distribution.
+* Main spec gear takes priority over off-spec regardless of rank, except for Socials.
+* T1 set and T1 level off-set gear is rolled on by Core, then non-core if no Core wants it or already has it.
+* Winning 1 piece of tier gear locks you out of receiving a 2nd piece of tier until another player has received a piece of the same tier. This prevents someone from getting lucky and cleaning up at the expense of the rest of the class. 
+Winning a piece of tier you rolled on does _not_ lock you out of receiving non-tier gear, though how much loot someone has received plays a role in the Loot Council's decision.
+* T2, Weapons, Trinkets, Rings, Cloaks and other higher priority items will be decided via Loot Council. The Loot Council is composed of the Class Leaders, Officers, and the Guild Masters. Class Leaders will bring a name or names to the table, and the Council will discuss it. The major factors for receiving loot from the loot council are, in no particular order:
+1. Attendance
+2. Performance
+3. Level of upgrade
+4. Recent acquisitions
