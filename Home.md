@@ -1,1 +1,1 @@
-Welcome to the tribute wiki!
+Tribute is a progression guild with a laid back atmosphere. Our goals are simple. Down bosses, collect purples, and enjoy playing classic World of Warcraft with awesome people. We don't believe it's necessary to min/max in order to clear the content vanilla has to offer. We want you to log in and have fun with your guild, not to compete for "server firsts" in a game from 2004. 
