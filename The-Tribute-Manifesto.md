@@ -38,7 +38,7 @@ Raiders are the first level raiding members of the guild. Raiders are expected t
 
 Core Raiders are the upper level raiding rank and backbone of the guild. Core Raiders are given priority on raid spots, and many pieces of gear. Being promoted to Core is up to your Class Leader and your ability to fulfill the following:
 
-1. Maintain 75% or greater attendance over a 2 week period
+1. Maintain 75% or greater attendance over a rolling 2 week period
 2. Have pre-raid best in slot gear and/or consistently work to improve your gear outside of raids
 3. Have an optimal raid spec
 4. Understand your class mechanics and perform up to your Class Leader's expectations. Your class leader will know what your gear and spec is, and expectations are set appropriately.
